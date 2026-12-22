@@ -631,7 +631,8 @@ section {
     opacity: 0.8;
 }
 
-.project-container {
+.projects-container {
+    display: block;
     width: 100%;
     max-width: 1200px;
     margin: 50px auto;
@@ -652,6 +653,7 @@ section {
 /* Category headings */
 .project-category h2 {
     margin-bottom: 20px;
+    font-size: 1.6rem;
     text-align: center;
 }
 /* Project grid */
