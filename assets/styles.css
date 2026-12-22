@@ -90,11 +90,6 @@ section {
 /* LANDING PAGE CARD */
 .landing-page {
     overflow: hidden;
-    /*
-    background-image: url("mtnpark.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat; */
 
     position: fixed;
     inset: 0;
@@ -130,7 +125,7 @@ section {
 }
 
 .logo-wrapper:hover{
-    transform: scale(1.2); 
+    transform: scale(1.1); 
 }
 .landing-logo {
     image-rendering: crisp-edges;
@@ -154,7 +149,7 @@ section {
 
 .landing-logo:hover {
     box-shadow: 0 0 12px rgba(228, 249, 242, 0.694);
-    transform: scale(1.15);
+    transform: scale(1.10);
     color: lightseagreen;
     cursor: pointer;
 }
@@ -165,7 +160,7 @@ section {
     position: absolute;
     top: 110%;
     left: 50%;
-    transform: translateX(-50%);
+    transform: translateX(-35%);
 
     background-color: black;
     color: white;
@@ -187,7 +182,7 @@ section {
 .landing-logo a:hover::after {
     opacity: 1;
     visibility: visible;
-    transform: translateX(-50%) translateY(5px);
+    transform: translateX(-35%) translateY(5px);
 }
 
 .mini-logo {
