@@ -581,31 +581,48 @@ section {
     text-align: center;
     box-shadow: 0 4px 18px rgba(0,0,0,0.1);
 }
-/* PROJECTS Page Styling */
-.project-category {
-    padding: 40px 10%;
+/* PROJECTS PAGE LAYOUT */
+/* Main Content Container */
+.projects-container {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
 }
-
-.project-category h2 {
-    margin-bottom: 20px;
+/* Page Heading */
+.projects-container .page-title {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+/* Project Categories */
+.projects-containter .project-category {
+    width: 100%;
+    padding: 20px 0;
+    margin: 0 0 30px 0;
+}
+/* Category Headings */
+.projects-container .project-category h2 {
+    text-align: center;
     font-size: 1.6rem;
+    margin: 0 0 20px 0;
 }
-
-.projects-grid {
+/* Project grid */
+.projects-container .projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 20px;
-
     align-items: stretch;
 }
-
-.project-card {
+/* Project cards */
+.projects-container .project-card {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
 
     width: 100%;
-    max-width: 320px;
+    max-width: none;
     height: 100%;
 
     background: rgba(255, 255, 255, 0.08);
@@ -616,57 +633,20 @@ section {
 
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-
-.project-card:hover {
+/* Project card hover */
+.projects-container .project-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
 }
-
-.project-card h3 {
+/* Card headings */
+.projects-container .project-card h3 {
     margin-top: 0;
 }
-
-.project-card p {
+/* Card descriptions */
+.projects-container .project-card p {
+    padding: 0;
     font-size: 0.9rem;
     opacity: 0.8;
-}
-
-.projects-container {
-    display: block;
-    width: 100%;
-    max-width: 1200px;
-    margin: 50px auto;
-    padding: 20px;
-}
-/* Projects page title */
-.projects-container .page-title {
-    width: 100%;
-    text-align: center;
-    margin-bottom: 30px;
-}
-/* Projects categories */
-.project-category {
-    width: 100px;
-    padding: 20px 0;
-    margin: 0 0 30px 0;
-}
-/* Category headings */
-.project-category h2 {
-    margin-bottom: 20px;
-    font-size: 1.6rem;
-    text-align: center;
-}
-/* Project grid */
-.projects-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-    align-items: stretch;
-}
-/* Project cards */
-.project-card {
-    width: 100px;
-    max-width: none;
 }
 
 
