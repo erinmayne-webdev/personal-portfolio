@@ -130,7 +130,7 @@ section {
 }
 
 .logo-wrapper:hover{
-    transform: scale(1.2);
+    transform: scale(1.2); 
 }
 .landing-logo {
     image-rendering: crisp-edges;
