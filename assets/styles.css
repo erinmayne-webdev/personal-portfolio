@@ -125,7 +125,7 @@ section {
 }
 
 .logo-wrapper:hover{
-    transform: scale(1.02); 
+    transform: scale(1.01); 
 }
 .landing-logo {
     image-rendering: crisp-edges;
@@ -149,7 +149,7 @@ section {
 
 .landing-logo:hover {
     box-shadow: 0 0 12px rgba(228, 249, 242, 0.694);
-    transform: scale(1.02);
+    transform: scale(1.01);
     color: lightseagreen;
     cursor: pointer;
 }
