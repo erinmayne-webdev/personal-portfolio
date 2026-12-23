@@ -309,7 +309,7 @@ section {
 .footer-nav {
     display: flex;
     justify-content: center;
-    margin-bottom: 10px; 
+    margin-bottom: 0px; 
     background-color: black;
     padding: 20px;
     padding-bottom: env(safe-area-inset-bottom);
