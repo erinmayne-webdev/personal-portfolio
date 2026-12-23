@@ -311,7 +311,7 @@ section {
     justify-content: center;
     margin-bottom: 0px; 
     background-color: black;
-    padding: 20px;
+    padding: 10px 10px;
     padding-bottom: env(safe-area-inset-bottom);
 }
 
