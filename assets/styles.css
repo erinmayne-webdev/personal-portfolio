@@ -306,13 +306,17 @@ section {
 }
 
 /* Footer Nav */
+footer {
+    width: 100%;
+    margin-top: auto;
+    background-color: black;
+}
 .footer-nav {
     display: flex;
     justify-content: center;
     margin-bottom: 0px; 
     background-color: black;
-    padding: 10px 10px;
-    padding-bottom: env(safe-area-inset-bottom);
+    padding: 10px;
 }
 
 .footer-nav a {
@@ -737,7 +741,7 @@ section {
     display: flex;
     flex-direction: column;
     align-items: center;
-
+    flex: 1;
     padding: 40px 0;
 } 
 
