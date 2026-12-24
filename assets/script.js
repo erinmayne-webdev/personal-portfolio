@@ -31,44 +31,82 @@ function initVanta() {
     });
 }
 
-/* SUCCESS MESSAGE POP-UP */
+/* Contact Form Submission */
 const contactForm = document.getElementById("contact-form");
+
 if (contactForm) {
-    contactForm.addEventListener("submit", function (e) {
+    contactForm.addEventListener("submit", async function (e) {
         e.preventDefault(); // prevent default form submissiom
 
-    const form = this;
-    // send form data to FormSubmit.co
-    fetch(form.action, {
-        method: "POST",
-        body: new FormData(form),
-        headers: {
-            "Accept": "application/json"
-        }
-    })
-    .then(response => {
-        if (response.ok) {
-            // show success overlay
-            const overlay = document.getElementById("success-overlay");
-            if (overlay) {
-                overlay.classList.add("show");
+        const form = this;
+        const submitButton = form.querySelector(".submit-button");
+        const statusMessage = document.getElementById("form-status");
+        const overlay = document.getElementById("success-overlay");
 
-                setTimeout(() => {
-                    overlay.classList.remove("show");
-                }, 5000);
+        const originalButtonText = submitButton.value;
+        // Show loading state immediately
+        submitButton.disabled = true;
+        submitButton.value = "Sending...";
+
+        if (statusMessage) {
+            statusMessage.textContent = "Sending your message...";
+        }
+        // Prevent requests from waiting indefinitely
+        const controller = new AbortController();
+        const timeout = setTimeout(() => controller.abort(), 20000);
+
+            try {
+                const response = await fetch(
+                    "https://formsubmit.co/ajax/erinmayne.cloudservices@gmail.com", 
+                    {
+                        method: "POST", headers: {
+                            "Content-Type": "application/json",
+                            "Accept": "application/json"
+                        },
+                        body: JSON.stringify(
+                            Object.fromEntries(new FormData(form))
+                        ),
+                        signal: controller.signal
+                    }
+                );
+
+                const result = await response.json();
+
+                if (!response.ok ||
+                       result.success === false ||
+                       result.success === "false") {
+                            throw new Error(result.message || "Submission failed.");
+                    }
+                // Successful submission
+                form.reset();
+
+                if (statusMessage) {
+                    statusMessage.textContent = " ";
+                    }
+
+                if (overlay) {
+                    overlay.classList.add("show");
+
+                    setTimeout(() => {
+                        overlay.classList.remove("show");
+                    }, 5000);
+                }
+            } catch (error) {
+                console.error("Form submission error:", error);
+
+                if (statusMessage) {
+                    statusMessage.textContent = error.name === "AbortError" 
+                        ? "The request timed out. Please try again."
+                        : "Unable to send your message. Please try again.";
+                    }
+        } finally {
+            clearTimeout(timeout);
+
+            submitButton.disabled = false;
+            submitButton.value = originalButtonText;
             }
-            form.reset();
-
-        } else {
-            alert("There was an error sending your message. Please try again later.");
-        }
-    })
-        .catch(() => {
-            alert("There was an error sending your message. Please try again later.");
-        });
-    });
+});
 }
-
 // Close button for success message
 const closeSuccessBtn = document.getElementById("close-success");
 
