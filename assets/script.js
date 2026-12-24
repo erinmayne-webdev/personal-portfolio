@@ -278,7 +278,7 @@ document.addEventListener("DOMContentLoaded", () => {
         initVanta();
     }
 
-    /*Hamburger Menu*/
+    /* Main Hamburger Menu */
     const hamburger = document.getElementById("hamburger");
     const navMenu = document.getElementById("nav-links");
 
@@ -303,4 +303,29 @@ document.addEventListener("DOMContentLoaded", () => {
             });
         });
     }
+    /* Footer Hamburger Menu */
+    const footerHamburger = document.getElementById("footer-hamburger");
+    const footerLinks = document.getElementById("footer-links");
+
+        if (footerHamburger && footerLinks) {
+            // Open and close footer menu
+            footerHamburger.addEventListener("click", (e) => {
+                e.stopPropagation();
+                footerLinks.classList.toggle("active");
+            });
+            // Prevent clicks inside footer menu from closing it
+            footerLinks.addEventListener("click", (e) => {
+                e.stopPropagation();
+            });
+            // Outside click closes footer menu 
+            document.addEventListener("click", () => {
+                footerLinks.classList.remove("active");
+            });
+            // Link click closes footer menu
+            footerLinks.querySelectorAll("a").forEach(link => {
+                link.addEventListener("click", () => {
+                    footerLinks.classList.remove("active");
+                });
+            });
+        }
 });
