@@ -344,6 +344,10 @@ footer {
     padding: 12px 20px;
     cursor: pointer;
     margin: 0 auto;
+    transition: color 0.3s ease;
+}
+.footer-hamburger:hover {
+    color: lightseagreen;
 }
 /* Mobile Footer Nav */
 @media (max-width: 768px) {
