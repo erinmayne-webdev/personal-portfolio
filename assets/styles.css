@@ -1,7 +1,6 @@
 /* GLOBAL styling */
 * {
     box-sizing: border-box;
-}
 
 html, body {
     width: 100%;
@@ -337,16 +336,11 @@ footer {
 
 /* ABOUT ME PAGE Layout */
 .about-container {
-    display: flex;
-    gap: 40px;
-    
-    max-width: 1200px;
-    margin: 50px auto;
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    margin: 40px auto;
     padding: 20px;
-}
-/* left column */
-.about-me {
-    flex: 3;
 }
 
 .about-me h1 {
@@ -357,50 +351,68 @@ footer {
     line-height: 1.8;
     margin-bottom: 20px;
 }
-/* right column */
-.about-sidebar {
-    flex: 1;
+.about-intro {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 30px;
 }
-
+/* Profile photo */
 .linkedin-profile {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    max-width: 250px;
-
-    padding: 10px 20px;
+    flex: 0 0 220px;
+    max-width: 220px;
+    padding: 0;
 }
 
-.linkedin-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-
-    background-color: rgba(255, 255, 255, 0.08);
-    padding: 15px;
-    
+.linkedin-profile img {
+    display: block;
+    width: 100%;
+    height: auto;
     border-radius: 12px;
-    box-shadow: 0 0 12px rgba(255, 255, 255, 0.2);
-
-    position: sticky;
-    top: 120px;
+    object-fit: cover;
 }
-
-.linkedin-button {
+/* Introduction text */
+.about-intro-text {
+    flex: 1;
+    min-width: 0;
+}
+/* Resume button */
+.resume-button {
     display: inline-block;
-  
+    margin-top: 20px;
+    padding: 10px 20px;
+    
     background-color: #0077b5;
     color: white;
     text-decoration: none;
-
-    padding: 5px 10px;
     border-radius: 8px;
 
-    margin-top: 10px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
 }
 
-.linkedin-button:hover {
+.resume-button:hover {
+    background-color: lightseagreen;
     transform: scale(1.05);
+}
+/* Mobile layout */
+@media (max-width: 768px) {
+    .about-container {
+        margin: 20px auto;
+        padding: 15px;
+    }
+    .about-intro {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .linkedin-profile {
+        flex: none;
+        width: 200px;
+        max-width: 100%;
+    }
+    .about-intro-text {
+        width: 100px;
+    }
 }
 
 /* CONTACT PAGE Layout */
