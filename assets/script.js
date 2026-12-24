@@ -72,11 +72,14 @@ if (contactForm) {
 
                 const result = await response.json();
 
-                if (!response.ok ||
-                       result.success === false ||
-                       result.success === "false") {
-                            throw new Error(result.message || "Submission failed.");
-                    }
+                console.log("FormSubmit response:", result);
+
+                if (
+                    !response.ok ||
+                    String(result.success) !== "true"
+                ) {
+                    throw new Error(result.message || "Submission failed.");
+                }
                 // Successful submission
                 form.reset();
 
@@ -97,7 +100,7 @@ if (contactForm) {
                 if (statusMessage) {
                     statusMessage.textContent = error.name === "AbortError" 
                         ? "The request timed out. Please try again."
-                        : "Unable to send your message. Please try again.";
+                        : error.message || "Unable to send your message. Please try again.";
                     }
         } finally {
             clearTimeout(timeout);
