@@ -343,6 +343,10 @@ footer {
     padding: 20px;
 }
 
+.about-me {
+    width: 100px;
+}
+    
 .about-me h1 {
     margin-bottom: 20px;
 }
@@ -351,20 +355,21 @@ footer {
     line-height: 1.8;
     margin-bottom: 20px;
 }
+/* Profile Introduction */
 .about-intro {
     display: flex;
     align-items: flex-start;
     gap: 30px;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
 }
 /* Profile photo */
-.linkedin-profile {
-    flex: 0 0 220px;
-    max-width: 220px;
+.profile-photo {
+    flex: 0 0 250px;
+    max-width: 250px;
     padding: 0;
 }
 
-.linkedin-profile img {
+.profile-photo img {
     display: block;
     width: 100%;
     height: auto;
@@ -376,7 +381,23 @@ footer {
     flex: 1;
     min-width: 0;
 }
+
+.about-intro-text p, .about-details p {
+    line-height: 1.8;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+/* Remaining Content */
+.about-details {
+    width: 100%;
+}
 /* Resume button */
+.resume-container {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 30px;
+    padding: 10px;
+}
 .resume-button {
     display: inline-block;
     margin-top: 20px;
@@ -405,13 +426,16 @@ footer {
         align-items: center;
         gap: 20px;
     }
-    .linkedin-profile {
+    .profile-photo {
         flex: none;
         width: 200px;
         max-width: 100%;
     }
     .about-intro-text {
         width: 100px;
+    }
+    .resume-container {
+        justify-content: center;
     }
 }
 
