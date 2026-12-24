@@ -253,7 +253,7 @@ section {
 /* mobile nav */
 .hamburger { /* hide on desktop */
     display: none;
-    font-size: 28px;
+    font-size: 16px;
     background: none;
     border: none;
     color: white;
