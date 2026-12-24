@@ -28,64 +28,66 @@
     </header>
 <!-- MAIN PAGE CONTENT -->
 <main class="contact-container">
-<!-- left column display -->
-
-<div class="contact-form"> <!-- BEGIN CONTACT FORM -->
-    <div class="form-title">
-        <h2>Leave a Message</h2>
-        <p>Please allow 24-48 business hours for return contact</p>
-    </div>
-    <form id="contact-form" action="https://formsubmit.co/erinmayne.cloudservices@gmail.com" method="POST"> <!-- FORM SUBMISSION HANDLED BY FORMSUBMIT.CO -->
-        <table class="contact-table">
-            <tr>
-                <td><label for="firstname">First Name:</label></td>
-                <td><input type="text" id="firstname" name="firstname" placeholder="First Name" required></td> 
-            </tr>
-            <tr>
-                <td><label for="lastname">Last Name:</label></td>
-                <td><input type="text" id="lastname" name="lastname" placeholder="Last Name" required></td> 
-            </tr>       
-            <tr>
-                <td><label for="email">Email:</label></td>
-                <td><input type="email" id="email" name="email" placeholder="someone@gmail.com" required></td> 
-            </tr>          
-            <tr>
-                <td><label for="message">Message:</label></td>
-                <td><textarea id="message" name="message" rows="6" placeholder="Enter your message" required></textarea></td>
-            </tr>
-        </table>
-        <!--HIDDEN FORM FIELDS-->
-        <input type="hidden" name="_template" value="table"> <!--formats email in table layout-->
-        <input type="hidden" name="_captcha" value="false"> <!--disables spam check-->
-        <input type="hidden" name="_subject" value="New Portfolio Contact Message"> <!--sets email subject line-->
-        <br>
-        <div class="button-wrap"> <!-- SUBMIT BUTTON -->
-            <input type="submit" value="Submit" class="submit-button"> 
+    <!-- Direct Contact Info -->
+    <section class="contact-sidebar">
+        <h2>Reach Out Directly</h2>
+        <p><strong>Hours | </strong> Monday-Friday: 9AM - 5PM (MST)</p>
+        <p><strong>Email | </strong><a href="mailto:erinmayne.cloudservices@gmail.com?subject=Portfolio Inquiry" class="email-link">erinmayne.cloudservices@gmail.com</a></p>
+        <p><strong>Phone | </strong><a href="tel:+17197739461" class="phone-link">(719) 773-9461</a></p>
+    
+        <div class="social-links"> <!-- SOCIAL MEDIA LINKS -->
+            <span class="social-label"><strong>Social |</strong></span>
+            <a href="https://linkedin.com/in/erinmayne-cloudservices" target="_blank">
+                <img src="assets/linkedin-icon.png" alt="linkedin icon">
+            </a>
+            <a href="https://github.com/erinmayne-webdev" target="_blank">
+                <img src="assets/github-icon.png" alt="github icon">
+            </a>
+            <a href="https://tiktok.com/@server.mayne" target="_blank">
+                <img src="assets/tiktok-icon.png" alt="tiktok icon">
+            </a>
         </div>
-    </form>
-</div>
-<!-- right column display -->
-<aside class="contact-sidebar">
-    <h2>Reach Out Directly</h2>
-    <p><strong>Hours | </strong> Monday-Friday: 9AM - 5PM (MST)</p>
-    <p><strong>Email | </strong><a href="mailto:erinmayne.cloudservices@gmail.com?subject=Portfolio Inquiry" class="email-link">erinmayne.cloudservices@gmail.com</a></p>
-    <p><strong>Phone | </strong><a href="tel:+17197739461" class="phone-link">(719) 773-9461</a></p>
-    
-    <div class="social-links"> <!-- SOCIAL MEDIA LINKS -->
-        <span class="social-label"><strong>Social |</strong></span>
-        <a href="https://linkedin.com/in/erinmayne-cloudservices" target="_blank">
-            <img src="assets/linkedin-icon.png" alt="linkedin icon">
-        </a>
-        <a href="https://github.com/erinmayne-webdev" target="_blank">
-            <img src="assets/github-icon.png" alt="github icon">
-        </a>
-        <a href="https://tiktok.com/@server.mayne" target="_blank">
-            <img src="assets/tiktok-icon.png" alt="tiktok icon">
-        </a>
-    </div>
-    
-</aside>
-</section>
+    </section>
+    <!-- BEGIN CONTACT FORM -->
+    <section class="contact-form"> 
+        <div class="form-title">
+            <h2>Leave a Message</h2>
+            <p>Please allow 24-48 business hours for return contact</p>
+        </div>
+        
+        <form id="contact-form" action="https://formsubmit.co/erinmayne.cloudservices@gmail.com" method="POST"> <!-- FORM SUBMISSION HANDLED BY FORMSUBMIT.CO -->
+       
+            <div class="contact-field">
+                <label for="firstname">First Name:</label>
+                <input type="text" id="firstname" name="firstname" placeholder="First Name" required> 
+            </div>
+        
+            <div class="contact-field">
+                <label for="lastname">Last Name:</label>
+                <input type="text" id="lastname" name="lastname" placeholder="Last Name" required>
+            </div> 
+        
+            <div class="contact-field">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="someone@gmail.com" required>
+            </div> 
+        
+            <div class="contact-field">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="6" placeholder="Enter your message" required></textarea></td>
+            </div>
+        <!--HIDDEN FORM FIELDS-->
+            <input type="hidden" name="_template" value="table"> <!--formats email in table layout-->
+            <input type="hidden" name="_captcha" value="false"> <!--disables spam check-->
+            <input type="hidden" name="_subject" value="New Portfolio Contact Message"> <!--sets email subject line-->
+        <!-- SUBMIT BUTTON -->
+            <div class="button-wrap"> 
+                <input type="submit" value="Submit" class="submit-button"> 
+            </div>
+        
+        </form>
+    </section>
+
 </main>
 <!-- BOTTOM NAVIGATION BAR -->
 <footer>
