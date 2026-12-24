@@ -309,11 +309,12 @@ footer {
     width: 100%;
     margin-top: auto;
     background-color: black;
+    position: relative;
 }
 .footer-nav {
     display: flex;
     justify-content: center;
-    margin-bottom: 0px; 
+    margin-bottom: 0; 
     background-color: black;
     padding: 10px;
 }
@@ -332,6 +333,48 @@ footer {
 
 .footer-nav a:hover {
     color: lightseagreen;
+}
+/* Footer Hamburger */
+.footer-hamburger {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding: 12px 20px;
+    cursor: pointer;
+    margin: 0 auto;
+}
+/* Mobile Footer Nav */
+@media (max-width: 768px) {
+
+    .footer-hamburger {
+        display: block;
+    }
+    .footer-nav {
+        display: none;
+        position: absolute;
+        bottom: 100%;
+        left: 0;
+        width: 100%;
+        box-sizing: border-box;
+        flex-direction: column;
+        align-items: center;
+        padding: 10px 0;
+        z-index: 100;
+    }
+    .footer-nav.active {
+        display: flex;
+    }
+    .footer-nav a {
+        padding: 12px 20px;
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+    .footer-nav a:not(:last-child)::after {
+        conter: none;
+    }
 }
 
 /* ABOUT ME PAGE Layout */
