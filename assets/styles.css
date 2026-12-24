@@ -358,13 +358,14 @@ footer {
 /* Profile Introduction */
 .about-intro {
     display: flex;
-    flex-direction: row-reverse;
+    flex-direction: row;
     align-items: flex-start;
     gap: 30px;
     margin-bottom: 20px;
 }
 /* Profile photo */
 .profile-photo {
+    order: 2;
     flex: 0 0 180px;
     max-width: 180px;
     padding: 0;
@@ -379,6 +380,7 @@ footer {
 }
 /* Introduction text */
 .about-intro-text {
+    order: 1;
     flex: 1;
     min-width: 0;
 }
