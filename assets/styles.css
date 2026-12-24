@@ -326,7 +326,6 @@ footer {
 }
 
 .footer-nav a:not(:last-child)::after {
-    content: "|";
     margin-left: 10px;
     color: white;
 }
