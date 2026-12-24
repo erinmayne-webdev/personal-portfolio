@@ -336,11 +336,10 @@ footer {
 
 /* ABOUT ME PAGE Layout */
 .about-container {
-    display: block;
     width: 100%;
-    max-width: 1200px;
-    margin: 40px auto;
-    padding: 20px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px;
 }
 
 .about-me {
