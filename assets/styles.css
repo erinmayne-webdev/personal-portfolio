@@ -358,6 +358,7 @@ footer {
 /* Profile Introduction */
 .about-intro {
     display: flex;
+    flex-direction: row-reverse;
     align-items: flex-start;
     gap: 30px;
     margin-bottom: 20px;
